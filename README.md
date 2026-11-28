@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Prince Raj Sahu  
+# 👋 Hi, I'm Prince Raj
 
 🎓 B.Tech CSE (2028) | UIT Prayagraj  
 💻 C, C++, Java  
